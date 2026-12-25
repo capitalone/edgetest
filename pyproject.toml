@@ -152,6 +152,7 @@ exclude_newer = "3 days"
 
 [[tool.edgetest.env]]
 name = "core"
+python_version = "3.12"
 extras = [
     "tests",
 ]
@@ -168,6 +169,7 @@ upgrade = [
 
 [[tool.edgetest.env]]
 name = "low"
+python_version = "3.12"
 extras = [
     "tests",
 ]
