@@ -102,7 +102,7 @@ lint.ignore = [
     "complex-structure",                         # Add back in later
     "deprecated-import",                         # ``typing.x`` is deprecated, use ``x`` instead
     "docstring-tab-indentation",                 # Docstring indentation. Using formatter instead.
-    "if-else-block-instead-of-if-exp",           # Use ternary operator instead of if-else blocks.
+    "if-else-assignment-to-same-variable",       # Use ternary operator instead of if-else blocks.
     "indentation-with-invalid-multiple",         # Check indentation level. Using formatter instead.
     "indentation-with-invalid-multiple-comment", # Check indentation level. Using formatter instead.
     "line-too-long",                             # Line too long. Using formatter instead.
@@ -110,7 +110,7 @@ lint.ignore = [
     "non-pep585-annotation",                     # ``typing.x`` is deprecated, use ``x`` instead
     "over-indented",                             # Check indentation level. Using formatter instead.
     "suppressible-exception",                    # Use ``contextlib.suppress(FileNotFoundError)`` insetad of try - execpt - pass.
-    "triple-single-quotes",                      # Use triple single quotes. Using formatter instead.
+    "unconventional-docstring-quotes",           # Use triple single quotes. Using formatter instead.
     "whitespace-before-punctuation",             # Check whitespace. Using formatter instead.
 ]
 lint.per-file-ignores."**/{tests,docs}/*" = [
